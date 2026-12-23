@@ -820,13 +820,16 @@ header.scrolled .cart-icon-btn i { color: var(--dark); }
 /* ============================================
    PRODUCTS GRID (3 Pharma Products)
    ============================================ */
-.products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.products-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .product-card { background: white; border-radius: 20px; overflow: hidden; border: 1px solid var(--grey-200); box-shadow: var(--shadow-sm); transition: var(--transition); position: relative; display: flex; flex-direction: column; }
 .product-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: transparent; }
 .product-card-badge { position: absolute; top: 14px; left: 14px; z-index: 2; padding: 6px 14px; border-radius: 50px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: white; }
 .product-card-badge.intimate { background: linear-gradient(135deg, var(--pink), var(--pink-light)); }
 .product-card-badge.respiratory { background: linear-gradient(135deg, #0d7a5f, #14b8a6); }
 .product-card-badge.digestive { background: linear-gradient(135deg, #7c1e4d, #c0437f); }
+.product-card-badge.bone { background: linear-gradient(135deg, #5b21b6, #a855f7); }
+.product-card-img.fit-pack { background: #f7f7f9; }
+.product-card-img.fit-pack img { object-fit: contain; padding: 10px; }
 .product-card-img { height: 260px; overflow: hidden; background: var(--grey-100); cursor: pointer; }
 .product-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); display: block; }
 .product-card:hover .product-card-img img { transform: scale(1.06); }
@@ -895,6 +898,7 @@ header.scrolled .cart-icon-btn i { color: var(--dark); }
 .product-intimate { border-top: 4px solid var(--pink); }
 .product-resp { border-top: 4px solid var(--teal); }
 .product-digest { border-top: 4px solid var(--plum); }
+.product-bone { border-top: 4px solid #7c3aed; }
 
 .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .feat-card { background: white; border: 1px solid var(--grey-200); border-radius: var(--radius-lg); padding: 30px 26px; transition: var(--transition); position: relative; overflow: hidden; }
@@ -906,6 +910,7 @@ header.scrolled .cart-icon-btn i { color: var(--dark); }
 .feat-ico.green { background: linear-gradient(135deg, var(--green-deep), var(--green-light)); }
 .feat-ico.teal { background: linear-gradient(135deg, #0a5c48, #14b8a6); }
 .feat-ico.plum { background: linear-gradient(135deg, var(--plum), #c0437f); }
+.feat-ico.violet { background: linear-gradient(135deg, #5b21b6, #a855f7); }
 .feat-prod { font-family: var(--font-display); font-size: 0.66rem; font-weight: 800; letter-spacing: 1.2px; color: var(--green-deep); text-transform: uppercase; }
 .feat-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--dark); margin: 8px 0 10px; }
 .feat-card p { font-size: 0.87rem; color: var(--grey-500); line-height: 1.7; }
@@ -927,16 +932,18 @@ header.scrolled .cart-icon-btn i { color: var(--dark); }
 .why-num { font-family: var(--font-display); font-size: 0.75rem; font-weight: 800; color: var(--grey-300); letter-spacing: 1px; }
 .why-tag { display: inline-block; margin-top: 16px; padding: 6px 14px; background: var(--grey-100); border-radius: 50px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.4px; color: var(--green-deep); text-transform: uppercase; }
 
-.finder-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.finder-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .finder-card { border-radius: var(--radius-lg); padding: 32px 28px; cursor: pointer; transition: var(--transition); border: 1px solid var(--grey-200); background: white; position: relative; overflow: hidden; }
 .finder-card:hover { transform: translateY(-7px); box-shadow: var(--shadow-lg); }
 .finder-card.finder-blue { border-top: 5px solid var(--pink); }
 .finder-card.finder-teal { border-top: 5px solid var(--teal); }
 .finder-card.finder-plum { border-top: 5px solid var(--plum); }
+.finder-card.finder-violet { border-top: 5px solid #7c3aed; }
 .finder-ico { width: 60px; height: 60px; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; color: white; margin-bottom: 18px; }
 .finder-blue .finder-ico { background: linear-gradient(135deg, var(--pink), var(--pink-light)); }
 .finder-teal .finder-ico { background: linear-gradient(135deg, #0a5c48, #14b8a6); }
 .finder-plum .finder-ico { background: linear-gradient(135deg, var(--plum), #c0437f); }
+.finder-violet .finder-ico { background: linear-gradient(135deg, #5b21b6, #a855f7); }
 .finder-card h3 { font-size: 1.15rem; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
 .finder-symptoms { font-size: 0.82rem; color: var(--grey-500); margin-bottom: 16px; }
 .finder-solution { background: var(--grey-100); border-radius: 14px; padding: 14px 16px; margin-bottom: 18px; }
@@ -955,10 +962,14 @@ header.scrolled .cart-icon-btn i { color: var(--dark); }
 .btn-lg { padding: 16px 32px; font-size: 0.92rem; }
 .btn-outline-dark { background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.3); }
 .btn-outline-dark:hover { background: white; color: var(--dark); transform: translateY(-2px); }
-.cta-products { display: flex; gap: 14px; justify-content: center; }
-.cta-pimg { width: 120px; height: 150px; border-radius: 18px; overflow: hidden; background: white; box-shadow: var(--shadow-lg); transform: rotate(-2deg); transition: var(--transition); }
+.cta-products { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.cta-pimg { width: 100px; height: 132px; border-radius: 18px; overflow: hidden; background: white; box-shadow: var(--shadow-lg); transform: rotate(-2deg); transition: var(--transition); }
 .cta-pimg:nth-child(2) { transform: rotate(2deg) translateY(-8px); }
 .cta-pimg:nth-child(3) { transform: rotate(-1deg); }
+.cta-pimg:nth-child(4) { transform: rotate(2deg) translateY(-6px); }
+.pm-main-img.fit-pack { background: #f7f7f9; }
+.pm-main-img.fit-pack img { object-fit: contain; }
+.pm-thumbs img.fit-thumb { object-fit: contain; background: white; }
 .cta-pimg:hover { transform: translateY(-6px) rotate(0); }
 .cta-pimg img { width: 100%; height: 100%; object-fit: cover; }
 

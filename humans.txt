@@ -15,6 +15,7 @@ Role: Complete website design, development & SEO
 1. GYN-GUARD Feminine Wash (100ml, pH 3.5-4.5)
 2. Misaka Herbal Cough Syrup (120ml — Ivy 35mg + Thyme 20mg + Licorice 20mg)
 3. Laxity Digestive Comfort Tablets (30 Tabs — Senna 40mg + Prune 100mg)
+4. CL-9 Tablet (30 Tabs — Calcium from Red Algae 1000mg, Vitamin D3 1000 IU, Vitamin K2 50mcg, Collagen 200mg)
 
 /* THANKS */
 Thanks for visiting BioNature!
